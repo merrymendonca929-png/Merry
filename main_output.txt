@@ -1,0 +1,9 @@
+=== SISTEMA PERITU PROBLEMA KARETA TOYOTA ===
+username: admin
+Password: ****
+confirmasi: 3
+Login susesu!
+Bemvindu Mai Sistema Peritu!
+
+
+** Process exited - Return Code: 0 **
